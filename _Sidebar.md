@@ -1,5 +1,6 @@
 * [Home](https://github.com/LvInSaNevL/LiLio/wiki)
 * [Hardware](https://github.com/LvInSaNevL/LiLio/wiki)
+  * [Parts List](https://github.com/LvInSaNevL/LiLio/wiki/Hardware:PartsList)
 * [Software](https://github.com/LvInSaNevL/LiLio/wiki/Software)
   * [Building from Source](https://github.com/LvInSaNevL/LiLio/wiki/software-:Building-From-Source)
   * [Contributing](https://github.com/LvInSaNevL/LiLio/wiki/software:Contributing)
