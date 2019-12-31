@@ -4,6 +4,7 @@
     _|"""""|_|"""""|_|"""""|_|"""""|_|"""""| 
     "`-0-0-'"`-0-0-'"`-0-0-'"`-0-0-'"`-0-0-' 
 
+## Note - LiLio is still very young and the software and the hardware can and will change frequently, please be aware of this when making purchasing/contributing decisions
 
 This page will be the root of the hardware section on this wiki. Although, right now there isn't a ton here so I guess check out the other pages!
 

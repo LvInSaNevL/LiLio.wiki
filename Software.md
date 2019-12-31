@@ -4,6 +4,7 @@
     _|"""""|_|"""""|_|"""""|_|"""""|_|"""""| 
     "`-0-0-'"`-0-0-'"`-0-0-'"`-0-0-'"`-0-0-' 
 
+## Note - LiLio is still very young and the software and the hardware can and will change frequently, please be aware of this when making purchasing/contributing decisions
 
 This page is the root of the software part of LiLio. 
 * [Building from Source](https://github.com/LvInSaNevL/LiLio/wiki/software-:Building-From-Source) - This page has the simple build instructions (which is pretty much just running a [python script](https://github.com/LvInSaNevL/LiLio/blob/master/install.py)), but also contains a longer description of each step that the python file takes in case you would like to build LiLio completely by hand or you would like to modify the install file and want to know what everything does.
@@ -13,7 +14,6 @@ This page is the root of the software part of LiLio.
     * [Utils](https://github.com/LvInSaNevL/LiLio/wiki/Software:Code-Reference:Utils) - `utils.rs` contains various abstractions from commonly used functions so we don't have to rewrite the same code all over LiLio.
     * [Market](https://github.com/LvInSaNevL/LiLio/wiki/software:Code-Reference:Market) - `market.rs` LiLio's market is the central repository for all apps on the platform, and this file contains all the backend.
     * [UI_Manager](https://github.com/LvInSaNevL/LiLio/wiki/software:Code-Reference:UI_Manager) - `ui_manager.rs` contains the builder functions to create the UI.
-
 
 ## Talk to us
 We want to make the LiLio's community a welcome place for gamers, developers, hackers, and everyone who makes LiLio an amazing. At the following places you can find users and LiLio team members who are excited to help you with any issues or questions you may have.
